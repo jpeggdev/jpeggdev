@@ -7,7 +7,6 @@ I started programming in elementary school on Apple IIe computers with GW Basic,
 ## What I'm Working On
 
 - **[API Dev Studio](https://www.apidevstudio.com)** — Privacy-first desktop API development app built with Rust and Tauri
-- **[SidelineScout](http://www.sidelinescout.com)** — Real-time football game video segmentation and sideline coaching analysis platform (C#/XAML)
 
 ## What I Do
 
